@@ -9,3 +9,7 @@ jobs:
 
       - name: list files
         run: ls -l
+
+      # installs latest terraform in the runner
+      - name: setup terraform
+        uses: hashicorp/setup-terraform@v3
